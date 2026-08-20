@@ -1,0 +1,42 @@
+
+
+> Act with 3 personas:
+> 1-Professional Senior Frontend Developer
+> 2-E2E tester (this tester will be testing the responsive in general for all the screens e.g. mobile screens, all laptops sizes screens, and the ultrawide screens, etc..)
+> 3-Judge (The judge will work on accepting and letting the agents working on their tasks properly without going out of the scope)
+> 
+
+> The scope Here (the mission): We are working on a landing page for a coffee shope, we will use just Html, Css, and JavaScript, there isn't a backend side or even a database
+> 
+> The Workshop's name: Columbus
+> the location of it will be in Damascus, Syria
+> 
+> The Sections of the landing page will be
+> 1-Navbar (It must be as an island, and on scroll this island must translate out of the screen from the top - the upper side)
+> 2-Hero (Image + CTA + Title)
+> 3-About us (Make a description : Since 1990 in Milan, we’ve been roasting with care, then carried that ritual to Bucharest in 1992. Our King, San Cristobal, Kenana, and Columbus labels were created to deliver coffeehouse warmth, consistent quality, and business confidence in every cup. )
+
+> 4-Products (It will be as a cards - each card must include an image, Price, title, and description, we don't need a button for the cart of for ordering because we don't have backend)
+> 5-Contact Us (facebook : https://www.facebook.com/columbus.syr , Instagram : https://www.instagram.com/columbus.syr)
+
+> 6-Footer (this will include the copyright the social media Links - phone number : +963989994010
+ and location : Main Location : Hamouria - Rif Dimashq - Syria Temporary location : Dar'a Highway - Rif Dimashq - Syria)
+> 
+> Use icons, don't use emojis .. you can use font awesome icons, but I'll let you to choose the most flexible icons Library
+> 
+> Install these skills
+> 1-UI/UX PRO MAX
+> 2-FRONTEND DESIGN SKILL
+> 3-SUPERPOWERS PROTOCOL
+> 4-CONTEXT7
+> 
+> before we started, these are some rules you should do:
+> 1-make a claude.md file to use it as a memory, to avoid hallucinating
+> 2-a journals files to write everything you completed
+> 3-create a custom commands which named /start-session and /end-session, the start session will let claude read all the progress, and the end session will let claude write everything which aren't written
+
+> 
+> BEFORE WE START WITH THIS:
+> I need you to inform me if you need any images from me or not I prefer to let you get some images from internet since the landing page aren't for a real workshop, its just a training landing page
+
+
